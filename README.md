@@ -4,7 +4,7 @@
 
 **Des brouillons d'audiodescription générés dans les silences des films tunisiens et francophones, relus et validés ligne par ligne par un·e audiodescripteur·rice humain·e.**
 
-[![CI](https://github.com/LouaySaidani/hackathonjunior/actions/workflows/ci.yml/badge.svg)](https://github.com/LouaySaidani/hackathonjunior/actions/workflows/ci.yml)
+[![CI](https://github.com/LouaySaidani/wasf/actions/workflows/ci.yml/badge.svg)](https://github.com/LouaySaidani/wasf/actions/workflows/ci.yml)
 [![Licence Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-blue.svg)](LICENSE)
 ![Accessibilité Lighthouse 100](https://img.shields.io/badge/Lighthouse%20a11y-100-brightgreen)
 
@@ -81,8 +81,8 @@ winget install -e --id Gyan.FFmpeg
 ### 2. Récupérer le code
 
 ```powershell
-git clone https://github.com/LouaySaidani/hackathonjunior.git
-cd hackathonjunior
+git clone https://github.com/LouaySaidani/wasf.git
+cd wasf
 ```
 
 > Le dépôt est privé : il faut avoir été invité sur GitHub.
